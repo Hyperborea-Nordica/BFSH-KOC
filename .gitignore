@@ -1,0 +1,64 @@
+# Compiled executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Temporary files
+*.tmp
+*~
+*.swp
+*.swo
+*.bak
+
+# Test files
+test.txt
+test.enc
+test_decrypted.txt
+test_wrong_password.txt
+*.enc
+*.dec
+
+# IDE specific
+.vscode/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build directories
+build/
+bin/
+obj/
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
